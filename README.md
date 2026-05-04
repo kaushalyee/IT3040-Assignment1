@@ -20,9 +20,9 @@ cd <your-repo-name>
 
 ### Step 2 - Install dependencies
 
-py -m pip install -U pip
-py -m pip install playwright openpyxl
-py -m playwright install
+- py -m pip install -U pip
+- py -m pip install playwright openpyxl
+- py -m playwright install
 
 ## How to Run
 
