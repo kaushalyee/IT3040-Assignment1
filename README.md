@@ -4,7 +4,7 @@
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project implements automated testing using Playwright to evaluate the accuracy of the **Sinhala transliteration feature** available at:
 https://www.pixelssuite.com/chat-translator
@@ -13,7 +13,7 @@ It focuses on identifying inaccuracies when converting **Singlish (chat-style Si
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 | Category      | Technology    |
 | ------------- | ------------- |
@@ -24,7 +24,7 @@ It focuses on identifying inaccuracies when converting **Singlish (chat-style Si
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
 * Automated testing of Sinhala transliteration functionality
 * Excel-driven test case execution
@@ -35,18 +35,9 @@ It focuses on identifying inaccuracies when converting **Singlish (chat-style Si
 
 ---
 
-## ⚙️ DevOps & Tooling
 
-* **Automation Framework:** Playwright
-* **Test Data Management:** Excel (OpenPyXL)
-* **Execution:** CLI-based Python script
-* **Testing Strategy:** Negative testing (FAIL scenarios)
-* **CI/CD (Optional Extension):** Can be integrated with GitHub Actions for automated test runs
-* **Deployment:** Local execution environment
 
----
-
-## 🏁 Getting Started
+##  Getting Started
 
 ### Step 1 – Clone the Repository
 
@@ -71,17 +62,9 @@ python test_automation.py --excel "Assignment 1 - Test cases.xlsx" --url "https:
 
 ---
 
-## 📊 API Documentation
 
-| Endpoint           | Method | Description                                         |
-| ------------------ | ------ | --------------------------------------------------- |
-| `/chat-translator` | GET    | Loads the transliteration interface                 |
-| `/translate`       | POST   | Processes Singlish input and returns Sinhala output |
-| `/status`          | GET    | Checks system availability                          |
 
----
-
-## 🧪 Testing Approach
+##  Testing Approach
 
 * 50 test cases designed as **negative scenarios (expected failures)**
 * Covers all **24 Singlish input types**
@@ -95,7 +78,7 @@ python test_automation.py --excel "Assignment 1 - Test cases.xlsx" --url "https:
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 test_automation/
@@ -106,16 +89,9 @@ test_automation/
 
 ---
 
-## ⚠️ Important Notes
 
-* Do NOT manually edit **Actual Output** or **Status** columns
-* Ensure the Excel file is **closed before execution**
-* Repository must be **publicly accessible**
-* All test cases are uniquely created
 
----
-
-## 👤 Author
+##  Author
 
 **N.D.K.G.D.K.B Manawasinghe**
 IT23850064
