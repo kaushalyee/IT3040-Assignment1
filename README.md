@@ -60,15 +60,10 @@ py -m playwright install
 python test_automation.py --excel "Assignment 1 - Test cases.xlsx" --url "https://www.pixelssuite.com/chat-translator" --wait-ms 8000 --type-delay-ms 100 --slow-mo-ms 300 --save-every 1 --keep-open
 ```
 
-### Step 4 – Run the Script
-
-```bash
-python test_automation.py --excel "Assignment 1 - Test cases.xlsx" --url "https://www.pixelssuite.com/chat-translator" --wait-ms 8000 --type-delay-ms 100 --slow-mo-ms 300 --save-every 1 --keep-open
-```
 
 ---
 
-### Step 3 – Check Results
+### Step 4 – Check Results
 
 * Open `Assignment 1 - Test cases.xlsx`
 * The following will be automatically filled:
