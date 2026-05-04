@@ -43,9 +43,9 @@ python test_automation.py --excel "Assignment 1 - Test cases.xlsx" --url "https:
 ## Project Structure
 
 test_automation/
-├── test_automation.py
-├── Assignment 1 - Test cases.xlsx
-└── README.md
+|-- test_automation.py
+|-- Assignment 1 - Test cases.xlsx
+|-- README.md
 ## Notes
 - All 50 test cases are negative test cases (FAIL)
 - Test cases cover all 24 Singlish input types
